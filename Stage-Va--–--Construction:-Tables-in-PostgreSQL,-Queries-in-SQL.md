@@ -59,4 +59,3 @@ in your psql database to drop all the views and tables. Enter
 to exit your database and enter  
 `dropdb TrentonianaDB`  
 to drop the entire database.
-
