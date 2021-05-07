@@ -3,7 +3,7 @@ Click [here](https://github.com/TCNJ-degoodj/stage-v-group-3/tree/main/Code) to 
 
 [Stage IIa - Project Proposal and Specifications First Draft](https://github.com/TCNJ-degoodj/stage-v-group-3/blob/main/CAB%20Docs/Stage%202A%20-%20CAB%20Project%20Proposal%20-%20Group%203.pdf.pdf)  
 [Stage IIb - Project Proposal and Specifications Final Draft](https://github.com/TCNJ-degoodj/stage-v-group-3/blob/main/CAB%20Docs/Stage%202B%20-%20CAB%20Project%20Proposal%20-%20Group%203.pdf)  
-[Stage III - Database Model](https://github.com/TCNJ-degoodj/stage-v-group-3/blob/main/CAB%20Docs/Stage%20III%20-%20Database%20Model-Updated-4%E2%81%841%E2%81%8421.pdf)  
+[Stage III - Database Model](https://github.com/TCNJ-degoodj/stage-v-group-3/blob/main/CAB%20Docs/Stage%20III%20-%20Database%20Model%20Edited%204_11_21.pdf)  
 [Stage IV - Design](https://github.com/TCNJ-degoodj/stage-v-group-3/blob/main/CAB%20Docs/Stage%20IV%20-%20Design%20Edited%204_11_21.pdf)  
 [Mid-Semester Project Presentation](https://github.com/TCNJ-degoodj/stage-v-group-3/blob/main/CAB%20Docs/Mid-SemesterProjectPresentation.pdf)  
 [Stage Va - Tables (see our sql files)](https://github.com/TCNJ-degoodj/stage-v-group-3/tree/main/Code)  
